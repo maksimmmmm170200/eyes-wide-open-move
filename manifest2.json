@@ -1,0 +1,27 @@
+{
+  "id": "com.maksim.eyeswideopen",
+  "version": "1.0.0",
+  "name": "Eyes Wide Open Addon",
+  "description": "My short film on Stremio",
+  "resources": ["stream", "meta"],
+  "types": ["movie"],
+  "idPrefixes": ["eyeswideopen"],
+  "meta": [
+    {
+      "id": "eyeswideopen:001",
+      "type": "movie",
+      "name": "Eyes Wide Open",
+      "poster": "https://i.imgur.com/PenuW7D.jpeg",
+      "description": "My short film",
+      "year": 2024,
+      "genres": ["Short", "Drama"]
+    }
+  ],
+  "streams": [
+    {
+      "id": "eyeswideopen:001",
+      "url": "https://youtu.be/v2zRwdkowWQ",
+      "title": "Watch on YouTube"
+    }
+  ]
+}
